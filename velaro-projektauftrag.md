@@ -88,7 +88,7 @@ Das System soll ohne technisches Vorwissen bedienbar, DSGVO-konform und sowohl l
 |---|---|
 | Frontend | React + Next.js |
 | Styling | Tailwind CSS |
-| Backend / CMS | Payload CMS |
+| Backend / CMS | Next.js + Payload CMS |
 | Datenbank | PostgreSQL |
 | Authentifizierung | Payload Auth (JWT + bcrypt) |
 | Deployment | Docker + Docker Compose |
