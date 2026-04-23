@@ -146,6 +146,6 @@ Die Kooperationspartner stellen ihren Namen und ihr Unternehmen als Praxisrefere
 |---|---|---|---|
 | Auftraggeber | WebeckIT | | |
 | Auftragnehmer | Alexander-David Beck | | |
-| Betreuende Lehrperson | [Name des Professors] | | |
+| Betreuende Lehrperson |  | | |
 | Kooperationspartner | Christian Höfer | | |
 | Kooperationspartner | Christian Eichert | | |
