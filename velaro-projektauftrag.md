@@ -28,11 +28,9 @@
 
 Kleine und mittlere Unternehmen (KMU) im B2B-Bereich verwalten ihre Kunden, Aufträge und Termine häufig über eine Kombination aus Excel-Tabellen, E-Mail-Postfächern und handschriftlichen Notizen. Diese fragmentierte Arbeitsweise führt zu Informationsverlust, mangelnder Transparenz und ineffizienten Prozessen im Tagesgeschäft.
 
-Dazu kommt ein weiteres Problem das oft unterschätzt wird: Interne Aufgaben und Projekte ohne Kundenbezug werden häufig gar nicht strukturiert erfasst. To-do-Listen auf Notizzetteln, mündliche Absprachen und fehlende Zuständigkeiten führen dazu, dass interne Vorhaben ins Stocken geraten oder gänzlich in Vergessenheit geraten. Gerade in kleinen Teams ohne dediziertes Projektmanagement fehlt ein zentraler Ort für interne Aufgaben und Projekte.
+Dazu kommt ein weiteres Problem das oft unterschätzt wird: Interne Aufgaben und Projekte werden häufig gar nicht strukturiert erfasst. Fehlende Zuständigkeiten und mündliche Absprachen führen dazu, dass interne Vorhaben ins Stocken geraten oder gänzlich in Vergessenheit geraten.
 
-Bestehende Softwarelösungen am Markt sind für diese Zielgruppe ungeeignet, da sie entweder zu kostspielig, zu komplex in der Bedienung oder nicht DSGVO-konform betreibbar sind. Eine einfache, schlanke und auf den KMU-Alltag zugeschnittene Lösung fehlt am Markt.
-
-WebeckIT, als Auftraggeber dieses Projekts, benötigt für den eigenen Betrieb ein solches System und sieht gleichzeitig die Möglichkeit, dieses als Softwareprodukt an bestehende Kunden anzubieten.
+Bestehende Softwarelösungen sind für diese Zielgruppe oft zu kostspielig, zu komplex oder nicht DSGVO-konform betreibbar.
 
 ---
 
